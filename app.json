@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "com.arvinsingla.SeeTV"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.arvinsingla.SeeTV"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#208AEF",
+          "android": {
+            "image": "./assets/images/splash-icon.png",
+            "imageWidth": 76
+          }
+        }
+      ],
+      [
+        "@react-native-tvos/config-tv",
+        {
+          "isTV": true,
+          "androidTVIcon": "./assets/tv_icons/seerrtv-icon.png",
+          "androidTVBanner": "./assets/tv_icons/seerrtv-icon-small-1x.png",
+          "appleTVImages": {
+            "icon": "./assets/tv_icons/seerrtv-icon.png",
+            "iconSmall": "./assets/tv_icons/seerrtv-icon-small-1x.png",
+            "iconSmall2x": "./assets/tv_icons/seerrtv-icon-small-2x.png",
+            "topShelf": "./assets/tv_icons/seerrtv-shelf-1x.png",
+            "topShelf2x": "./assets/tv_icons/seerrtv-shelf-2x.png",
+            "topShelfWide": "./assets/tv_icons/seerrtv-shelf-wide-1x.png",
+            "topShelfWide2x": "./assets/tv_icons/seerrtv-shelf-wide-2x.png"
+          }
+        }
+      ],
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "name": "SeeTV",
+    "slug": "SeeTV"
+  }
+}
