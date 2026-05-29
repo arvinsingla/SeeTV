@@ -3,7 +3,6 @@ import { useRouter } from 'expo-router';
 import { useDebounce } from 'use-debounce';
 import { useInfiniteQuery, useQueryClient } from "@tanstack/react-query"
 import { SearchEvent, SelectItemEvent, TvosSearchView, type SearchResult } from 'expo-tvos-search';
-import ParallaxScrollView from '@/components/ParallaxScrollView';
 import { ThemedText } from '@/components/ThemedText';
 import useAppStore from '@/lib/store';
 import { MediaType } from '@/lib/types';
@@ -120,7 +119,7 @@ export default function SearchScreen() {
 			isLoading={isFetching}
 			topInset={80}
 			onSearch={onSearch}
-      		onSelectItem={handlePress}
+			onSelectItem={handlePress}
 			textColor="#E5E5E5"
 			accentColor="#ffffff"
 			cardWidth={280}

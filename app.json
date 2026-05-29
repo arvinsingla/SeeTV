@@ -5,7 +5,7 @@
     "ios": {
       "supportsTablet": true,
       "icon": "./assets/expo.icon",
-      "bundleIdentifier": "com.arvinsingla.SeeTV"
+      "bundleIdentifier": "com.arvinsingla.seeTV"
     },
     "android": {
       "adaptiveIcon": {
@@ -15,7 +15,7 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.arvinsingla.SeeTV"
+      "package": "com.arvinsingla.seeTV"
     },
     "web": {
       "output": "static",
@@ -54,7 +54,7 @@
     ],
     "experiments": {
       "typedRoutes": true,
-      "reactCompiler": true
+      "reactCompiler": false
     },
     "name": "SeeTV",
     "slug": "SeeTV"

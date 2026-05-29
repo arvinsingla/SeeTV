@@ -11,12 +11,11 @@ export function ThemedTextInput({
 	const theme = useTheme();
 
   return (
-    <View style={[styles.container, { backgroundColor: theme.colors.card }]}>
+    <View style={[styles.container]}>
       <TextInput
         style={[
           styles.input,
           {
-            backgroundColor: 'transparent',
             color: theme.colors.text,
           }
         ]}
@@ -30,8 +29,6 @@ const useThemedTextInputStyles = function (scale: number) {
 	return StyleSheet.create({
 		container: {
 			height: 45 * scale,
-			borderRadius: 10 * scale,
-			overflow: 'hidden',
 		},
 		input: {
 			flex: 1,

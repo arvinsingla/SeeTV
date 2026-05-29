@@ -142,65 +142,65 @@ export default function SettingScreen() {
 
   return (
     <ParallaxScrollView>
-			<ThemedText>Please enter all the server information and test your connection. You can only save the settings after a successful test.</ThemedText>
-      <Picker
-        label="Connection Type"
-        options={connectionTypeOptions}
-        selectedOption={connectionType}
-        onOptionSelected={setConnectionType}
-      />
-			<Picker
-				label="Authentication Type"
-				options={authTypeOptions}
-				selectedOption={authType}
-				onOptionSelected={setAuthType}
-			/>
-			{authType === 'user' &&
-				<>
-					<ThemedText>{SETTINGS_USERNAME}</ThemedText>
-					<ThemedTextInput
-						value={username}
-						onChangeText={setUsername}
-						placeholder={SETTINGS_USERNAME_PLACEHOLDER}
-					/>
-					<ThemedText>{SETTINGS_PASSWORD}</ThemedText>
-					<ThemedTextInput
-						value={password}
-						secureTextEntry={true}
-						onChangeText={setPassword}
-						placeholder={SETTINGS_PASSWORD_PLACEHOLDER}
-					/>
-				</>
-			}
-			{authType === 'key' &&
-				<>
-					<ThemedText>{SETTINGS_KEY}</ThemedText>
-					<ThemedTextInput
-						value={key}
-						onChangeText={setKey}
-						placeholder={SETTINGS_KEY_PLACEHOLDER}
-					/>
-				</>
-			}
+		<ThemedText>Please enter all the server information and test your connection. You can only save the settings after a successful test.</ThemedText>
+		<Picker
+			label="Connection Type"
+			options={connectionTypeOptions}
+			selectedOption={connectionType}
+			onOptionSelected={setConnectionType}
+		/>
+		<Picker
+			label="Authentication Type"
+			options={authTypeOptions}
+			selectedOption={authType}
+			onOptionSelected={setAuthType}
+		/>
+		{authType === 'user' &&
+			<>
+				<ThemedText>{SETTINGS_USERNAME}</ThemedText>
+				<ThemedTextInput
+					value={username}
+					onChangeText={setUsername}
+					placeholder={SETTINGS_USERNAME_PLACEHOLDER}
+				/>
+				<ThemedText>{SETTINGS_PASSWORD}</ThemedText>
+				<ThemedTextInput
+					value={password}
+					secureTextEntry={true}
+					onChangeText={setPassword}
+					placeholder={SETTINGS_PASSWORD_PLACEHOLDER}
+				/>
+			</>
+		}
+		{authType === 'key' &&
+			<>
+				<ThemedText>{SETTINGS_KEY}</ThemedText>
+				<ThemedTextInput
+					value={key}
+					onChangeText={setKey}
+					placeholder={SETTINGS_KEY_PLACEHOLDER}
+				/>
+			</>
+		}
 
-			<ThemedText>{SETTINGS_ADDRESS}</ThemedText>
-      <ThemedTextInput
-        value={address}
-        onChangeText={setAddress}
-        placeholder={SETTINGS_ADDRESS_PLACEHOLDER}
-      />
-      <ThemedText>{SETTINGS_PORT}</ThemedText>
-      <ThemedTextInput
-        value={port}
-        onChangeText={setPort}
-        placeholder={SETTINGS_PORT_PLACEHOLDER}
-        keyboardType='numeric'
-      />
-      <ThemedView style={styles.buttonRow}>
-				<TvButton disabled={!address && !port} onPress={clear} type={TvButtonType.destructive} title="Clear" />
-				<TvButton disabled={!address && !port && !username && !password} onPress={test} title="Test" />
-				<TvButton disabled={!isValid} onPress={save} type={TvButtonType.cancel} title="Save" />
-			</ThemedView>
+		<ThemedText>{SETTINGS_ADDRESS}</ThemedText>
+		<ThemedTextInput
+			value={address}
+			onChangeText={setAddress}
+			placeholder={SETTINGS_ADDRESS_PLACEHOLDER}
+		/>
+		<ThemedText>{SETTINGS_PORT}</ThemedText>
+		<ThemedTextInput
+			value={port}
+			onChangeText={setPort}
+			placeholder={SETTINGS_PORT_PLACEHOLDER}
+			keyboardType='numeric'
+		/>
+	<	ThemedView style={styles.buttonRow}>
+			<TvButton disabled={!address && !port} onPress={clear} type={TvButtonType.destructive} title="Clear" />
+			<TvButton disabled={!address && !port && !username && !password} onPress={test} title="Test" />
+			<TvButton disabled={!isValid} onPress={save} type={TvButtonType.cancel} title="Save" />
+		</ThemedView>
     </ParallaxScrollView>
   );
 }

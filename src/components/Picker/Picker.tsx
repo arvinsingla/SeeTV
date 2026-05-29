@@ -35,13 +35,13 @@ const Picker: React.FC<PickerProps> = ({ label, options, selectedOption, onOptio
         onPress={handlePress}
         style={({ focused }) => [
           styles.button,
-					{
-            backgroundColor: theme.colors.card,
-            shadowColor: '#000000',
-            shadowOffset: focused ? { width: 0, height: 8 } : undefined,
-            shadowOpacity: focused ? 0.25 : 0,
-            shadowRadius: focused ? 16 : 0,
-            transform: [{ scale: focused ? 1.02 : 1 }]
+			{
+				backgroundColor: theme.colors.card,
+				shadowColor: '#000000',
+				shadowOffset: focused ? { width: 0, height: 8 } : undefined,
+				shadowOpacity: focused ? 0.25 : 0,
+				shadowRadius: focused ? 16 : 0,
+				transform: [{ scale: focused ? 1.01 : 1 }]
           },
         ]}
         tvParallaxProperties={{
@@ -76,7 +76,7 @@ const usePickerStyles = function (scale: number) {
 			alignItems: 'center',
 			fontSize: 23 * scale,
 			height: 45 * scale,
-			borderRadius: 10 * scale,
+			borderRadius: 20 * scale,
 			paddingHorizontal: 20 * scale,
 		},
 		option: {
